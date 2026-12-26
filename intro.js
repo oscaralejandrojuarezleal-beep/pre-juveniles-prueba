@@ -22,8 +22,8 @@ async function intro(rapida){if($('#intro'))return;const X=ls(PROX),t0=performan
  let p,k;if(X?.p?.texto&&FOT[X.k]){p=X.p;k=X.k}else{const L=Object.keys(PINI).map(Number).filter(n=>!(S.palV||[]).includes(n)),n=(L.length?L:Object.keys(PINI).map(Number))[Math.random()*(L.length||Object.keys(PINI).length)|0];p=comoPal(n,PINI[n]);k=PV[n][7][0]}
  ls(PROX,null);IN={t:p.texto,r:p.referencia,v:p.versionBiblia||'',a:'v',f:0,k,img:null,P:p};const M=IN,L=LET[FOT[k].L],c=$('#inC'),espera=ms=>new Promise(r=>setTimeout(r,ms));
  const letra=Promise.race([document.fonts.load(`${L[1]} 40px ${L[0]}`,'aáñ¿').then(()=>{palL[L[0]]=1}).catch(()=>{}),espera(900)]),foto=fFoto(k).catch(()=>null),mi=imgDe(mU(k));
- /* la presentación dura lo justo: un segundo, y hasta dos y medio si la foto se está bajando por primera vez */
- await Promise.all([letra,Promise.race([foto,espera(2500)]),espera(rapida?500:Math.max(0,1100-t0))]);if(IN!==M)return;
+ /* la presentación dura lo justo: un segundo; con tope fijo, para no pasar nunca de tres aunque nada responda */
+ await Promise.race([Promise.all([letra,foto,espera(rapida?500:Math.max(0,1000-t0))]),espera(rapida?2000:Math.max(250,2300-t0))]);if(IN!==M)return;
  M.img=fMem[k]||await mi;$('#inF').style.backgroundImage=`url(${mU(k)})`;c.setAttribute('aria-label',M.t+' '+M.r+'. Tocá para leerlo en contexto');if(!fMem[k])c.classList.add('bor');pinI();d.classList.add('lis');
  if(!fMem[k])foto.then(i=>{if(IN===M&&i){M.img=i;pinI()}c.classList.remove('bor')});
  await listo_;if(!S.usr)return;S.pal=p;S.palD=hoy();S.palK={r:p.referencia,k};visto(p);S.fotU=[...(S.fotU||[]).filter(x=>x!==k),k].slice(-60);guarda();if((ruta()[0]==='inicio'||!ruta()[0])&&$('main'))pinta(0);prepara()}
