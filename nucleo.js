@@ -96,3 +96,6 @@ H.salir=()=>pregunta('Cerrar sesión',S.colaB.length||S.colaL.length?'Hay cambio
 /* ---------- arranque ---------- */
 let _pal;function palabra(){if(_pal)return;_pal=cam('PROMESA_SIGUIENTE').then(p=>{if(p.texto){S.pal=p;S.palD=hoy();if(p.racha){S.cam=S.cam||{};S.cam.racha=p.racha}guarda();if(ruta()[0]==='inicio'||!ruta()[0])repinta()}}).catch(()=>{_pal=null})}
 function arranca(){sync().catch(()=>{}).finally(()=>{extras();palabra()})}
+
+/* el menú de texto elegido no tapa lo que se acaba de tocar */
+const heVe=e=>requestAnimationFrame(()=>{const m=$('.he'),r=e&&e.getBoundingClientRect();if(!m||!r)return;const t=m.getBoundingClientRect().top;if(r.bottom>t-12&&r.height<t-100)scrollBy({top:r.bottom-t+20,behavior:'smooth'})});
