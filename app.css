@@ -100,3 +100,7 @@ a.m{text-decoration:none;color:#fff}a.m.sol,a.m.lima{color:#1d1000}.k b{overflow
 @media(max-width:400px){.gr text{font-size:22px}.gr .n{font-size:23px}}
 @media(min-width:980px) and (max-width:1100px){.gr text{font-size:20px}}
 @media(max-width:400px){.gr.ru text:not(.n){font-size:17.500px}}
+
+@font-face{font-family:Real;src:url(letra-real.woff2) format("woff2");font-weight:700;font-display:swap}@font-face{font-family:Elegante;src:url(letra-elegante.woff2) format("woff2");font-weight:600;font-display:swap}@font-face{font-family:Mano;src:url(letra-mano.woff2) format("woff2");font-weight:700;font-display:swap}@font-face{font-family:Fuerte;src:url(letra-fuerte.woff2) format("woff2");font-weight:400;font-display:swap}@font-face{font-family:Serena;src:url(letra-serena.woff2) format("woff2");font-weight:600;font-display:swap}
+#lien{width:auto;max-width:100%;max-height:min(52dvh,560px);transition:filter .25s}#lien.bor{filter:blur(5px)}.imf{justify-content:center;margin:14px 0 2px}.fons{gap:10px;padding:12px 2px 8px;scroll-snap-type:x proximity}.fons button{width:80px;height:auto;border:0;background:none;padding:0;border-radius:14px;scroll-snap-align:start;color:#fff;font:600 12.5px/1.2 Texto;text-align:center}.fons img,.fons i{display:block;width:80px;height:98px;object-fit:cover;border-radius:14px;border:2px solid #ffffff2e;margin-bottom:6px}.fons .on img,.fons .on i{border-color:#ffe14a;box-shadow:0 0 0 2px #ffe14a,0 6px 20px #ffe14a55}.fons .on{color:#ffe14a}
+@media(max-height:480px) and (orientation:landscape){#lien{max-height:62dvh}}
