@@ -135,3 +135,7 @@ a.m{text-decoration:none;color:#fff}a.m.sol,a.m.lima{color:#1d1000}.k b{overflow
 .dvb strong small{display:block;font-weight:600;color:var(--s);font-size:14.5px}
 .dvx{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:9px;max-width:460px}.dvx .b{padding:0 6px;min-width:0;gap:6px}
 .hA{display:flex;gap:12px;align-items:center;margin:4px 0 16px;padding:12px 14px;border-radius:18px;background:rgba(31,217,138,.2);border:1px solid rgba(31,217,138,.5);font-size:16px}.hA>svg{flex:none;width:22px;height:22px}.hA span{flex:1;min-width:0}#txt .lA{box-shadow:inset 3px 0 0 #1fd98a}.cs .med{background:linear-gradient(90deg,#1fd98a8c 50%,rgba(255,255,255,.1) 50%)}.he .pr{display:flex;gap:7px;align-items:center;background:#fff;color:#240a6b}.he .pr svg{width:18px;height:18px}
+
+/* libros: marca de hasta dónde leyó y cuántos párrafos hay elegidos entre hojas */
+.hstL{display:flex;gap:9px;align-items:center;margin:4px 0 20px;font:700 15px/1.3 Texto,system-ui,sans-serif;color:#7dffb8}.hstL svg{width:18px;height:18px;flex:none}.hstL:after{content:'';flex:1;height:2px;border-radius:2px;background:linear-gradient(90deg,#1fd98a,#1fd98a00)}.he .cuL{flex:none;align-self:center;padding:0 6px;font-weight:700;font-size:15px;white-space:nowrap}
+.he.heL{align-items:center}.he.heL button{margin:0;height:auto;align-self:center}.he.heL .cuL{order:-1;flex:0 0 100%;text-align:center;padding:0}
